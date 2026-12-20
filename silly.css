@@ -7,7 +7,10 @@ body{
     background-repeat: no-repeat;
     background-position: center;
     background-attachment: fixed;
-    color: #f5699e;
+    color: #c435f0;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    padding: 20px;
+    margin: 10px;
 
 }
 
@@ -28,6 +31,8 @@ body{
     
 }
 
+
+
 h1{
 
     color: #300e3d;
@@ -35,7 +40,8 @@ h1{
     font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
     text-align: center;
     font-weight: bold;
-
+    padding: 16px;
+    margin: 20px;
 }
 
 .heading{
@@ -47,4 +53,68 @@ h1{
     width: fit-content;
     padding: 0px 100px;
     margin: auto;
+    color: #2d033a;
+    font-weight: bold;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+
+}
+
+.topic {
+    font-size: 32px;
+    border: solid 8px;
+    border-color: #063047;
+    background-color: #42bfe2;
+    color: #032024;
+    border-radius: 20px;
+    width: fit-content;
+    padding: 0px 50px;
+    margin: 20px;
+    font-weight: bold;
+    
+    
+}
+
+.column {
+
+    border: solid 4px;
+    border-color: #42dfeb;
+    background: #000000;
+    border-radius: 20px;
+    width: fit-content;
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 30px;
+    font-size: 18px;
+    margin: 20px;
+    flex-direction: column;
+    
+
+
+}
+ .image {
+    border: solid 4px;
+    border-color: #31e7cf;
+    background: #000000;
+    border-radius: 22px;
+    width: fit-content;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 20px;
+    font-size: 20px;
+    margin: 20px;
+    
+ }
+h2{
+    font-size: 28px;
+    font-family:'Times New Roman', Times, serif;
+    margin-bottom: 10px;
+    padding: 0px 20px;
+    color: #0c445e;
+    font-weight: bold;
+    text-align: center;
+    
+
+
 }
